@@ -1,35 +1,31 @@
-# Friends feature — requirements
+# Friends feature
 
-**Status:** Requested; implementation pending original source files.
+**Documented in the supplied Windows game package.**
 
-## Required local behavior
-- Provide an **Add friend** action in the player profile or Friends panel.
-- Accept a friend's nickname and trim leading/trailing whitespace.
-- Reject an empty nickname.
-- Prevent duplicates using case-insensitive comparison.
-- Display the saved friends in a visible list.
-- Allow removing a friend, preferably with confirmation or undo.
-- Save the list locally and reload it when the game starts.
-- Handle a missing or damaged save file without crashing; start with an empty list and preserve a backup where practical.
+The Windows game manual included with the supplied build describes the following profile and friends features:
 
-## Online presence and multiplayer
-A local list can store nicknames while offline. Real-time **Online / In game** statuses, friend requests sent to other users, and joining a friend's session require an online service or game server. Until that exists, show a truthful **Offline / Local list** status rather than inventing presence.
+- Players can edit their nickname, status, and profile picture.
+- Friends can be added by nickname.
+- Friend lists, friend codes, and avatars are saved locally.
+- Profile and friends are preserved when campaign progress is reset.
 
-## Suggested local data format
+These details are taken from the package's `README.txt`. They describe the documented game behavior; the editable Python source is not available here, so the implementation has not yet been independently reviewed or modified.
 
-```json
-{
-  "friends": [
-    {"nickname": "ExamplePlayer", "added_at": "2026-12-17T00:00:00Z"}
-  ]
-}
-```
+## Current limitations
 
-Store this file in the user's application data directory, not beside a protected installation executable.
+A locally saved friends list does not by itself provide real-time online presence or multiplayer sessions. Do not display **Online / In game** statuses as real unless a server or online service is implemented and connected.
 
-## Acceptance checks
-- Adding a new nickname makes it appear in the list.
-- Adding the same nickname with different letter case is rejected.
-- Empty input is rejected with a helpful message.
-- Removing a nickname persists after restart.
-- A missing or malformed save file does not prevent the game from starting.
+## Future improvements to consider
+
+- Add duplicate-name validation if it is not already present.
+- Add a clear remove-friend action.
+- Improve feedback for invalid or empty nicknames.
+- Add import/export or backup for the local friends list.
+- Consider a server-backed friends system only if online status and joining friends are desired.
+
+## QA checklist for the existing build
+
+1. Add a friend by nickname.
+2. Restart the game and confirm the friend remains in the list.
+3. Check whether friend codes and avatars persist.
+4. Reset campaign progress and confirm the profile and friends are preserved.
