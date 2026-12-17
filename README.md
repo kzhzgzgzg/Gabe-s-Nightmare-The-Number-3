@@ -1,36 +1,36 @@
 # Gabe's Nightmare: The Number 3
 
-A Steam-inspired clicker / humorous horror game project.
+Игровой проект в жанре кликера с юмористической хоррор-атмосферой и оформлением в стиле Steam.
 
-## Project status
+## Состояние проекта
 
-This repository currently contains the project overview and development documentation. The editable Python source and a newly built Windows executable have not yet been added.
+В репозитории сейчас находятся описание проекта и документация по разработке. Редактируемый исходный код на Python и новая собранная версия для Windows пока не добавлены.
 
-## Planned fixes and features
+## Запланированные исправления и возможности
 
-- In **Gabe Newell mode**, display every visible digit `3` as `?`, including the timer. This is a presentation-only rule: game values, elapsed time, scores, prices, and save data must remain numeric and unchanged.
-- Restore a local friends list: add by nickname, prevent duplicates, list saved friends, remove entries, and persist the list between launches.
-- Do not display fake online statuses. Real online/offline presence and joining friends require a server or online service.
-- Preserve the recognizable Steam-inspired palette: `#171a21`, `#1b2838`, `#2a475e`, `#a3cf06`.
+- В **режиме Гейба Ньюэлла** каждая отображаемая цифра `3` должна заменяться на `?`, в том числе в таймере. Это изменение касается только отображения: игровые значения, прошедшее время, очки, цены и данные сохранения должны оставаться числовыми и не изменяться.
+- Восстановить локальный список друзей: добавление по игровому нику, защита от дубликатов, просмотр сохранённых друзей, удаление записей и сохранение списка между запусками игры.
+- Не показывать фиктивные сетевые статусы. Для отображения реального статуса «В сети» / «Не в сети» и подключения к игре друга потребуется сервер или онлайн-сервис.
+- Сохранить узнаваемую палитру в стиле Steam: `#171a21`, `#1b2838`, `#2a475e`, `#a3cf06`.
 
-## Repository structure
+## Структура репозитория
 
-- `docs/` — changelog, known issues, feature requirements, and roadmap.
-- `source/` — original Python source and assets should be added here when available.
-- `Game/` — Windows builds and checksums can be stored here when added.
+- `docs/` — журнал изменений, известные ошибки, требования к функциям и план развития.
+- `source/` — здесь будут размещены исходный код Python и игровые ресурсы, когда они станут доступны.
+- `Game/` — здесь можно будет хранить сборки для Windows и их контрольные суммы.
 
-## Documentation
+## Документация
 
-- [Changelog](docs/CHANGELOG.md)
-- [Known issues and Gabe mode timer bug](docs/BUG_REPORTS.md)
-- [Friends feature requirements](docs/FRIENDS_FEATURE.md)
-- [Development roadmap](docs/ROADMAP.md)
-- [Source files needed](source/README.md)
+- [Журнал изменений](docs/CHANGELOG.md)
+- [Известные ошибки и проблема с таймером в режиме Гейба](docs/BUG_REPORTS.md)
+- [Требования к системе друзей](docs/FRIENDS_FEATURE.md)
+- [План развития](docs/ROADMAP.md)
+- [Какие исходные файлы нужны](source/README.md)
 
-## Important source note
+## Важная информация об исходном коде
 
-The previously uploaded file named `GabeNightmare.py` was identified as a PyInstaller-packaged Windows executable, not a text-based Python source file. Renaming an EXE to `.py` does not convert it into source code. See [source/README.md](source/README.md).
+Ранее загруженный файл с именем `GabeNightmare.py` оказался исполняемым файлом Windows, упакованным с помощью PyInstaller, а не текстовым исходным кодом Python. Простое переименование EXE-файла в `.py` не превращает его в исходный код. Подробнее см. [source/README.md](source/README.md).
 
-## Current browser prototype
+## Текущий браузерный прототип
 
-The redesigned browser interface is a separate prototype, not a replacement for the Windows executable. It should not be described as a new Windows build.
+Обновлённый интерфейс для браузера — это отдельный прототип, а не замена Windows-версии игры. Его нельзя считать новой сборкой для Windows.
