@@ -1,20 +1,24 @@
 # Changelog
 
-All project updates are recorded here, newest first. Only shipped or committed changes should be described as completed.
+All project updates are recorded here, newest first. Only changes that have actually been added or verified should be described as completed.
 
-## 2026-12-17 — Repository documentation
+## 2026-12-17 — Game package documentation
 
 ### Added
-- Expanded the repository README and linked the development documentation.
+- Restored the repository README to English.
+- Documented the supplied Windows game's campaign, upgrades, achievements, profile, friends, languages, and save locations.
+- Added a `Game/` folder guide and the executable's SHA-256 checksum.
+- Updated the friends documentation using the manual included in the Windows package.
+
+### Still pending
+- Upload the Windows executable binary to the repository. The current GitHub connector can commit text files but does not support raw binary file uploads; the prepared ZIP package can be uploaded through GitHub's web interface.
+- Obtain the editable Python source and assets.
+- Investigate and fix the reported timer display issue in Gabe Newell mode.
+- Build and test a new Windows executable after source changes become possible.
+
+## 2026-12-17 — Initial repository documentation
+
+### Added
 - Added a dedicated `docs/` section for bugs, feature requirements, and roadmap.
 - Documented the expected Gabe Newell mode digit-masking behavior, including the timer.
-- Documented requirements for restoring a persistent local friends list.
-
-### Not implemented yet
-- The timer display has not been fixed in the Windows game.
-- The friends list has not been restored in the Windows game.
-- No new Windows executable has been built.
-- The original editable Python source has not yet been provided.
-
-### Source status
-The file previously supplied as `GabeNightmare.py` is a compiled PyInstaller Windows executable, not editable Python source. See [../source/README.md](../source/README.md).
+- Documented the source files required for safe modification.
